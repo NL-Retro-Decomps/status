@@ -17,6 +17,7 @@
 name: Uptime CI
 on:
   schedule:
+    # Every 5 minutes. Re-saved by a person so GitHub registers the schedule.
     - cron: "*/5 * * * *"
   repository_dispatch:
     types: [uptime]
