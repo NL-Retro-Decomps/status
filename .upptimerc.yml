@@ -15,6 +15,11 @@ sites:
     url: https://metrics.retrodecomps.nl/health
     headers:
       - "Authorization: Basic $MONITORING_AUTH"
+  # The browser ports run on the same server, under their own domain.
+  - name: A2 Racer II (browser port)
+    url: https://a2racer2.beroports.nl
+  - name: RedCat (browser port)
+    url: https://redcat-rrr.beroports.nl
 
 assignees:
   - berobloom
