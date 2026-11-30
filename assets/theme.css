@@ -1,0 +1,89 @@
+/* NL Retro Decomps colors for the Upptime status page, from the jackdaw badge
+   and the hub at retrodecomps.nl (infra docs/HUB.md).
+   Light: cream paper and violet-navy ink, like the hub's panels.
+   Dark: the hub's night sky.
+   Orange marks only the current navigation item, as it marks only the
+   selected menu item on the hub. The status colors come from the hub's
+   polder (field green, farm brick, sun amber); every status also has a text
+   label, so color is never the only signal. */
+:root {
+  --body-background-color: #f6eedf;
+  --body-text-color: #1a1530;
+  --card-background-color: #fffaf0;
+  --card-border-color: #d8ccb6;
+  --nav-background-color: #fffaf0;
+  --nav-border-bottom-color: #d8ccb6;
+  --nav-current-border-bottom-color: #e0650f; /* the badge orange, darkened to 3.3:1 on cream */
+
+  --up-border-left-color: #3f6b2a;
+  --down-border-left-color: #a4322a;
+  --degraded-border-left-color: #8a5a00;
+  --down-background-color: #f8dcd4;
+
+  --tag-color: #fffaf0;
+  --tag-up-background-color: #3f6b2a;
+  --tag-down-background-color: #a4322a;
+  --tag-degraded-background-color: #8a5a00;
+
+  --change-background-color: #f2b37a;
+  --code-color: #24358a;
+
+  --error-button-color: #fffaf0;
+  --error-button-background-color: #1f2a55;
+  --error-button-border-color: #0c1230;
+  --submit-button-color: #fffaf0;
+  --submit-button-background-color: #1f2a55;
+  --submit-button-border-color: #0c1230;
+
+  --graph-opacity: 1;
+  --graph-filter: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --body-background-color: #070b1f;
+    --body-text-color: #f1efe8;
+    --card-background-color: #111830;
+    --card-border-color: #2c3557;
+    --nav-background-color: #111830;
+    --nav-border-bottom-color: #2c3557;
+    --nav-current-border-bottom-color: #ff7a1a;
+
+    --up-border-left-color: #8dab55;
+    --down-border-left-color: #f08a7a;
+    --degraded-border-left-color: #f2c14e;
+    --down-background-color: #3a1a20;
+
+    --tag-color: #070b1f;
+    --tag-up-background-color: #8dab55;
+    --tag-down-background-color: #f08a7a;
+    --tag-degraded-background-color: #f2c14e;
+
+    --change-background-color: #6b3a2c;
+    --code-color: #b8c4ff;
+
+    --error-button-color: #fffaf0;
+    --error-button-background-color: #3a4a8c;
+    --error-button-border-color: #24358a;
+    --submit-button-color: #fffaf0;
+    --submit-button-background-color: #3a4a8c;
+    --submit-button-border-color: #24358a;
+  }
+}
+
+/* Upptime draws the response-time graphs as teal PNGs. Blending by
+   luminosity keeps their shape and takes the hue of the card, so they
+   stay neutral and leave the color to the status. */
+article.graph {
+  background-blend-mode: luminosity;
+}
+
+/* On the night background the blended graph comes out bright; a layer of
+   the card color over it brings it back to the weight of the text.
+   !important because Upptime's own rule repeats its scoped class three times. */
+@media (prefers-color-scheme: dark) {
+  article.graph {
+    background-image: linear-gradient(rgb(17 24 48 / 0.55), rgb(17 24 48 / 0.55)), var(--background) !important;
+    background-blend-mode: normal, luminosity;
+  }
+}
