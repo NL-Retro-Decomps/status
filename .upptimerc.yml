@@ -26,6 +26,8 @@ assignees:
 
 status-website:
   cname: status.retrodecomps.nl
+  # Colors of the jackdaw badge and the hub; assets/ is copied to the site root.
+  themeUrl: /theme.css
   logoUrl: https://retrodecomps.nl/apple-touch-icon.png
   favicon: https://retrodecomps.nl/favicon-32.png
   name: NL Retro Decomps status
