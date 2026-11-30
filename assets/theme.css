@@ -70,3 +70,20 @@
     --submit-button-border-color: #24358a;
   }
 }
+
+/* Upptime draws the response-time graphs as teal PNGs. Blending by
+   luminosity keeps their shape and takes the hue of the card, so they
+   stay neutral and leave the color to the status. */
+article.graph {
+  background-blend-mode: luminosity;
+}
+
+/* On the night background the blended graph comes out bright; a layer of
+   the card color over it brings it back to the weight of the text.
+   !important because Upptime's own rule repeats its scoped class three times. */
+@media (prefers-color-scheme: dark) {
+  article.graph {
+    background-image: linear-gradient(rgb(17 24 48 / 0.55), rgb(17 24 48 / 0.55)), var(--background) !important;
+    background-blend-mode: normal, luminosity;
+  }
+}
