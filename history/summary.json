@@ -40,18 +40,20 @@
     "url": "https://metrics.retrodecomps.nl/health",
     "icon": "https://icons.duckduckgo.com/ip3/metrics.retrodecomps.nl.ico",
     "slug": "server-health",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1932,
-    "timeDay": 2791,
-    "timeWeek": 2762,
-    "timeMonth": 2040,
-    "timeYear": 1932,
-    "dailyMinutesDown": {}
+    "time": 1944,
+    "timeDay": 2809,
+    "timeWeek": 2767,
+    "timeMonth": 2052,
+    "timeYear": 1944,
+    "dailyMinutesDown": {
+      "2027-01-02": 0
+    }
   },
   {
     "name": "A2 Racer II (browser port)",
