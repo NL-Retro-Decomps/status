@@ -40,19 +40,19 @@
     "url": "https://metrics.retrodecomps.nl/health",
     "icon": "https://icons.duckduckgo.com/ip3/metrics.retrodecomps.nl.ico",
     "slug": "server-health",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 1944,
-    "timeDay": 2809,
-    "timeWeek": 2767,
-    "timeMonth": 2052,
-    "timeYear": 1944,
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
+    "uptimeYear": "99.99%",
+    "time": 1948,
+    "timeDay": 2674,
+    "timeWeek": 2736,
+    "timeMonth": 2055,
+    "timeYear": 1948,
     "dailyMinutesDown": {
-      "2027-01-02": 0
+      "2027-01-02": 5
     }
   },
   {
